@@ -1,0 +1,28 @@
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <div id="titres" class="d-flex flex-column align-items-end mb-0" style="line-height: 1">
+      <a id="titre" class="mb-0 fs-1 fw-bold" href="{{path ('home') }}">ESPORTIFY</a>
+      <a id="titre2" class="mt-0 fs-4 fw-bold" href="{{path ('home') }}">France e-sport</a>
+    </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    <div class="collapse navbar-collapse justify-content-around" id="navbarNav">
+      <ul class="navbar-nav d-flex gap-lg-5 gap-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="{{path ('home') }}">Accueil</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{path ('evenement') }}">Evènements</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{path ('contact') }}">Contact</a>
+        </li>
+      </ul>
+    </div>
+    <div class="d-flex gap-2">
+        <button id="inscription" type="button" class="btn btn-sm md-2">Inscription</button>
+        <button id="connexion" type="button" class="btn btn-sm">Connexion</button>
+      </div>
+  </div>
+</nav>
